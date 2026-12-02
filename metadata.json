@@ -1,0 +1,6 @@
+{
+  "name": "BoloBee",
+  "description": "Complete offline kids learning game for English ABCs, Hindi Swar and Vyanjan, numbers 1-20, colors, shapes, and interactive mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
